@@ -1,0 +1,6 @@
+name=input("enter the name to format")
+print(name.upper())
+print(name.lower())
+print(name.title())
+print(name.capitalize())
+print(name.strip().title())
